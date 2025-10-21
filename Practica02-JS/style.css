@@ -1,0 +1,20 @@
+/*comentarios en css*/
+body {
+    background-color: #85ebef;
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 2em;
+}
+
+button {
+    background-color: #e69ee3; /* Green */
+    color: rgb(222, 232, 235);
+    padding: 15px 32px;
+    border: none;
+    border-radius: 5px;
+}
+
+ul {
+    list-style-type: square;
+    padding-left: 20px;
+}
